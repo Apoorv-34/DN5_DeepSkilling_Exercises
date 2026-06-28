@@ -1,0 +1,9 @@
+target/
+*.log
+.idea/
+*.class
+*.iml
+.project
+.classpath
+.settings/
+dependency-reduced-pom.xml
